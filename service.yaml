@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: front-end-landing-page
+  namespace: middleware
+spec:
+  selector:
+    app: front-end-landing-page
+  ports:
+    - protocol: TCP
+      port: 8080
+      targetPort: 8080
+      name: http
